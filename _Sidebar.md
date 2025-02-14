@@ -1,1 +1,2 @@
-test
+- [설정]()
+- [troubleshooting](https://github.com/toyland/toyland-project/wiki/troubleshooting)
