@@ -27,4 +27,4 @@
   - [X] [github actions에서 CI/CD 실패](https://github.com/toyland/toyland-project/wiki/github-actions%EC%97%90%EC%84%9C-CI-CD-%EC%8B%A4%ED%8C%A8)
   - [X] [취소된 주문 목록 조회에 대한 로직 오류](https://github.com/toyland/toyland-project/wiki/%EC%B7%A8%EC%86%8C%EB%90%9C-%EC%A3%BC%EB%AC%B8-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C%EC%97%90-%EB%8C%80%ED%95%9C-%EB%A1%9C%EC%A7%81-%EC%98%A4%EB%A5%98)
   - [X] [lazy loading으로 인한 오류](https://github.com/toyland/toyland-project/wiki/lazy-loading%EC%9C%BC%EB%A1%9C-%EC%9D%B8%ED%95%9C-%EC%98%A4%EB%A5%98)
-- [ ] [Team Member Introduction&Retrospective:팀원소개&회고]()
+- [ ] [Team Member Introduction&Retrospective:팀원소개&회고](https://github.com/toyland/toyland-project/wiki/Team-Member-Introduction&Retrospective:%ED%8C%80%EC%9B%90%EC%86%8C%EA%B0%9C&%ED%9A%8C%EA%B3%A0)
