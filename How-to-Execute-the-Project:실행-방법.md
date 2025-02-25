@@ -9,6 +9,6 @@
     3) 'docker ps' 를 실행해 'postgresql-container'가 제대로 실행되었는지 확인한다.
 
 ## 3. 플러그인 설치
-     'Http Client' TEST를 실행하기 위해 HTTP Client 플러그인을 설치한다.
+     Http Client TEST를 실행하기 위해 HTTP Client 플러그인을 설치한다.
      
 ## 4. Run 실행
