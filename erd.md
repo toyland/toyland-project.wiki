@@ -1,5 +1,5 @@
-erd 수정중
 
+![ERD](https://github.com/user-attachments/assets/7f69f26c-d3d6-446e-a137-0e9330b7f42f)
 
 ```sql
 create table p_category
