@@ -22,7 +22,7 @@
 - [X] [Requirements:요구사항](https://github.com/toyland/toyland-project/wiki/Requirements:%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
 - Troubleshooting:트러블슈팅
   - [X] [package structure 고민](https://github.com/toyland/toyland-project/wiki/%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0-%EC%84%A0%ED%83%9D-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
-  - [ ] [access denied exception 처리]()
+  - [ ] [access denied exception 처리](https://github.com/toyland/toyland-project/wiki/access-denied-exception-%EC%B2%98%EB%A6%AC)
   - [ ] [no property:Repository 인터페이스와 구현 클래스 패키지 위치 문제]()
   - [ ] [github actions에서 CI/CD 실패]()
   - [ ] [취소된 주문 목록 조회에 대한 로직 오류]()
