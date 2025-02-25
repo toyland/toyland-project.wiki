@@ -2,15 +2,7 @@
 - ### [troubleshooting](https://github.com/toyland/toyland-project/wiki/troubleshooting)
 
 - [ ] Instroduction:소개
-- [ ] Skiils:기술
-  - [ ] ide
-  - [ ] language
-  - [ ] framework
-  - [ ] database
-  - [ ] orm
-  - [ ] query builder
-  - [ ] test
-  - [ ] containerization tools
+- [ ] [Skiils:기술](https://github.com/toyland/toyland-project/wiki/Skiils:%EA%B8%B0%EC%88%A0)
 - [ ] How to Execute the Project:실행 방법
 - [ ] Design Artifacts:설계산출물
   - [X] [api](https://github.com/toyland/toyland-project/wiki/API-Endpoints)
