@@ -1,2 +1,40 @@
 - ### [역할 분담 및 컨벤션](https://github.com/toyland/toyland-project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EC%A0%95)
 - ### [troubleshooting](https://github.com/toyland/toyland-project/wiki/troubleshooting)
+
+- [ ] Instroduction:소개
+- [ ] Skiils:기술
+  - [ ] ide
+  - [ ] language
+  - [ ] framework
+  - [ ] database
+  - [ ] orm
+  - [ ] query builder
+  - [ ] test
+  - [ ] containerization tools
+- [ ] How to Execute the Project:실행 방법
+- [ ] Design Artifacts:설계산출물
+  - [ ] [api]()
+  - [ ] erd
+  - [ ] architecture
+  - [ ] convention
+    - [ ] commit message convent
+    - [ ] git flow
+    - [ ] package structure
+  - [ ] global concerns
+    - [ ] consistent common response object:일관된 반환 타입을 위한 객체 정의
+    - [ ] test code:서비스 통합 테스트
+    - [ ] data 추적/감사를 위한 auditing 정책
+    - [ ] soft-delete 정책
+    - [ ] security: 인증 방식(jwt), filter(인증, 인가)
+    - [ ] common exception handling policy
+    - [ ] swagger api document:API 문서화
+- [ ] Requirements:요구사항
+- [ ] Troubleshooting:트러블슈팅
+  - [ ] package structure 고민
+  - [ ] access denied exception 처리
+  - [ ] no property:Repository 인터페이스와 구현 클래스 패키지 위치 문제
+  - [ ] github actions에서 CI/CD 실패
+  - [ ] 취소된 주문 목록 조회에 대한 로직 오류
+  - [ ] lazy loading으로 인한 오류
+- [ ] Retrospective:회고
+- [ ] Team Member Introduction:팀원소개
