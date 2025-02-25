@@ -12,20 +12,20 @@
     - [X] [git flow](https://github.com/toyland/toyland-project/wiki/git%E2%80%90flow)
     - [X] [package structure](https://github.com/toyland/toyland-project/wiki/package-structure)
   - [ ] global concerns
-    - [ ] consistent common response object:일관된 반환 타입을 위한 객체 정의
-    - [ ] test code:서비스 통합 테스트
-    - [ ] data 추적/감사를 위한 auditing 정책
-    - [ ] soft-delete 정책
-    - [ ] security: 인증 방식(jwt), filter(인증, 인가)
-    - [ ] common exception handling policy
-    - [ ] swagger api document:API 문서화
+    - [ ] [consistent common response object:일관된 반환 타입을 위한 객체 정의]()
+    - [ ] [test code:서비스 통합 테스트]()
+    - [ ] [data 추적/감사를 위한 auditing 정책]()
+    - [ ] [soft-delete 정책]()
+    - [ ] [security: 인증 방식(jwt), filter(인증, 인가)]()
+    - [ ] [common exception handling policy]()
+    - [ ] [swagger api document:API 문서화]()
 - [ ] [Requirements:요구사항](https://github.com/toyland/toyland-project/wiki/Requirements:%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
 - [ ] Troubleshooting:트러블슈팅
   - [X] [package structure 고민](https://github.com/toyland/toyland-project/wiki/%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0-%EC%84%A0%ED%83%9D-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
-  - [ ] access denied exception 처리
-  - [ ] no property:Repository 인터페이스와 구현 클래스 패키지 위치 문제
-  - [ ] github actions에서 CI/CD 실패
-  - [ ] 취소된 주문 목록 조회에 대한 로직 오류
-  - [ ] lazy loading으로 인한 오류
-- [ ] Retrospective:회고
-- [ ] Team Member Introduction:팀원소개
+  - [ ] [access denied exception 처리]()
+  - [ ] [no property:Repository 인터페이스와 구현 클래스 패키지 위치 문제]()
+  - [ ] [github actions에서 CI/CD 실패]()
+  - [ ] [취소된 주문 목록 조회에 대한 로직 오류]()
+  - [ ] [lazy loading으로 인한 오류]()
+- [ ] [Retrospective:회고]()
+- [ ] [Team Member Introduction:팀원소개]()
