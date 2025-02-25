@@ -1,2 +1,2 @@
-- ### [역할 분담 및 컨벤션](https://github.com/toyland/toyland-project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EC%A0%95)
+- [역할 분담 및 컨벤션](https://github.com/toyland/toyland-project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EC%A0%95)
 - ### [troubleshooting](https://github.com/toyland/toyland-project/wiki/troubleshooting)
