@@ -1,4 +1,61 @@
 # API Endpoints
+## API 개수
+```java
+  - AddressController.java
+    ├── GET APIs: 2
+    ├── POST APIs: 1
+    ├── PUT APIs: 1
+    └── DELETE APIs: 1
+  - QnaController.java
+    ├── POST APIs: 1
+    ├── PUT APIs: 1
+    └── DELETE APIs: 1
+  - OrderController.java
+    ├── GET APIs: 2
+    ├── POST APIs: 1
+    ├── PUT APIs: 3
+    └── DELETE APIs: 1
+  - PaymentController.java
+    ├── GET APIs: 2
+    ├── POST APIs: 1
+    ├── PUT APIs: 1
+    └── DELETE APIs: 1
+  - ProductController.java
+    ├── GET APIs: 2
+    ├── POST APIs: 1
+    ├── PUT APIs: 1
+    └── DELETE APIs: 1
+  - RegionController.java
+    ├── GET APIs: 2
+    ├── POST APIs: 1
+    ├── PUT APIs: 1
+    └── DELETE APIs: 1
+  - ReviewController.java
+    ├── GET APIs: 2
+    ├── POST APIs: 1
+    ├── PUT APIs: 1
+    └── DELETE APIs: 1
+  - StoreController.java
+    ├── GET APIs: 2
+    ├── POST APIs: 2
+    ├── PUT APIs: 1
+    └── DELETE APIs: 1
+  - UserController.java
+    ├── GET APIs: 2
+    ├── POST APIs: 1
+    ├── PUT APIs: 1
+    └── DELETE APIs: 1
+==========================
+API Statistics
+==========================
+─ GET APIs: 20
+─ POST APIs: 11
+─ PUT APIs: 12
+─ DELETE APIs: 10
+─ Total APIs: 53
+==========================
+
+```
 
 ## 결제 (Payment API)
 
