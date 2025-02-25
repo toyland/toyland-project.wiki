@@ -13,9 +13,9 @@
   - [ ] containerization tools
 - [ ] How to Execute the Project:실행 방법
 - [ ] Design Artifacts:설계산출물
-  - [ ] [api]()
-  - [ ] erd
-  - [ ] architecture
+  - [ ] [api](https://github.com/toyland/toyland-project/wiki/API-Endpoints)
+  - [ ] [erd]()
+  - [ ] [architecture]()
   - [ ] convention
     - [ ] commit message convent
     - [ ] git flow
