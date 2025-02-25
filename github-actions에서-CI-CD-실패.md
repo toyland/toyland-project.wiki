@@ -7,7 +7,8 @@ DockerHub를 사용하여 레포지토리에 Docker컨테이너를 이미지화 
 ec2에서 DockerHub에 있는 Docker image를 pull하는 방식으로 적용했습니다.
 
 ## 해결에 사용한 기술이 있다면
-DockerHub: Docker 이미지를 저장하고 배포할 수 있는 클라우드 기반의 레지스트리 서비스
+Docker 이미지를 저장하고 배포할 수 있는 클라우드 기반의 레지스트리 서비스인
+DockerHub를 사용했습니다.
 
 ## 해결 방법
 빌드가 완료된 Docker 이미지를 DockerHub에 푸시했습니다. 
