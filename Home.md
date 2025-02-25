@@ -15,7 +15,7 @@
 - [ ] Design Artifacts:설계산출물
   - [X] [api](https://github.com/toyland/toyland-project/wiki/API-Endpoints)
   - [ ] [erd](https://github.com/toyland/toyland-project/wiki/erd)
-  - [ ] [architecture]()
+  - [X] [architecture](https://github.com/toyland/toyland-project/wiki/architecture)
   - [ ] convention
     - [ ] commit message convent
     - [ ] git flow
