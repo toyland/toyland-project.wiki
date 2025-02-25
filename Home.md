@@ -1,5 +1,4 @@
 - ### [역할 분담 및 컨벤션](https://github.com/toyland/toyland-project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EC%A0%95)
-- ### [troubleshooting](https://github.com/toyland/toyland-project/wiki/troubleshooting)
 
 - [ ] [Instroduction:소개](https://github.com/toyland/toyland-project/wiki/Instroduction:%EC%86%8C%EA%B0%9C)
 - [ ] [Skiils:기술](https://github.com/toyland/toyland-project/wiki/Skiils:%EA%B8%B0%EC%88%A0)
