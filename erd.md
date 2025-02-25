@@ -17,9 +17,6 @@ create table p_category
             references p_category
 );
 
-alter table p_category
-    owner to toyland;
-
 create table p_payment
 (
     payment_id     uuid not null primary key,
@@ -35,9 +32,6 @@ create table p_payment
                    ((ARRAY ['PRE_PAYMENT'::character varying, 'PENDING'::character varying, 'COMPLETED'::character varying])::text[]))
 );
 
-alter table p_payment
-    owner to toyland;
-
 create table p_region
 (
     region_id   uuid         not null primary key,
@@ -49,9 +43,6 @@ create table p_region
     updated_by  bigint,
     region_name varchar(100) not null
 );
-
-alter table p_region
-    owner to toyland;
 
 create table p_user
 (
@@ -72,9 +63,6 @@ create table p_user
             unique
 );
 
-alter table p_user
-    owner to toyland;
-
 create table p_address
 (
     address_id   uuid         not null primary key,
@@ -92,9 +80,6 @@ create table p_address
         constraint fk7f2h7a5qafkf43l0ip57s0vku
             references p_user
 );
-
-alter table p_address
-    owner to toyland;
 
 create table p_order
 (
@@ -132,9 +117,6 @@ create table p_order
             references p_address
 );
 
-alter table p_order
-    owner to toyland;
-
 create table p_store
 (
     store_id   uuid         not null
@@ -157,9 +139,6 @@ create table p_store
             references p_region
 );
 
-alter table p_store
-    owner to toyland;
-
 create table p_aiqna
 (
     ai_id      uuid not null
@@ -177,9 +156,6 @@ create table p_aiqna
         constraint fkcm26yvey8usuiubpql3buckce
             references p_store
 );
-
-alter table p_aiqna
-    owner to toyland;
 
 create table p_product
 (
@@ -199,9 +175,6 @@ create table p_product
             references p_store
 );
 
-alter table p_product
-    owner to toyland;
-
 create table p_order_product
 (
     order_product_id    uuid           not null primary key,
@@ -220,9 +193,6 @@ create table p_order_product
         constraint fk1r71xvtryns0xtgf79cr5emex
             references p_product
 );
-
-alter table p_order_product
-    owner to toyland;
 
 create table p_review
 (
@@ -245,9 +215,6 @@ create table p_review
             references p_store
 );
 
-alter table p_review
-    owner to toyland;
-
 create table p_store_category
 (
     store_category_id uuid not null primary key,
@@ -264,7 +231,4 @@ create table p_store_category
         constraint fk5xwl9dpya4yshrxp9mx53ph1h
             references p_store
 );
-
-alter table p_store_category
-    owner to toyland;
 ```
