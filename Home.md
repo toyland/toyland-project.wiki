@@ -18,7 +18,7 @@
   - [X] [architecture](https://github.com/toyland/toyland-project/wiki/architecture)
   - [ ] convention
     - [ ] (commit message convent)[https://github.com/toyland/toyland-project/wiki/commit-message-convent]
-    - [ ] git flow
+    - [ ] (git flow)[https://github.com/toyland/toyland-project/wiki/git%E2%80%90flow]
     - [ ] package structure
   - [ ] global concerns
     - [ ] consistent common response object:일관된 반환 타입을 위한 객체 정의
