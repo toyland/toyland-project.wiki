@@ -8,10 +8,10 @@
   - [X] [api](https://github.com/toyland/toyland-project/wiki/API-Endpoints)
   - [ ] [erd](https://github.com/toyland/toyland-project/wiki/erd)
   - [X] [architecture](https://github.com/toyland/toyland-project/wiki/architecture)
-  - [ ] convention
-    - [ ] [commit message convent](https://github.com/toyland/toyland-project/wiki/commit-message-convent)
-    - [ ] [git flow](https://github.com/toyland/toyland-project/wiki/git%E2%80%90flow)
-    - [ ] [package structure](https://github.com/toyland/toyland-project/wiki/package-structure)
+  - [X] convention
+    - [X] [commit message convent](https://github.com/toyland/toyland-project/wiki/commit-message-convent)
+    - [X] [git flow](https://github.com/toyland/toyland-project/wiki/git%E2%80%90flow)
+    - [X] [package structure](https://github.com/toyland/toyland-project/wiki/package-structure)
   - [ ] global concerns
     - [ ] consistent common response object:일관된 반환 타입을 위한 객체 정의
     - [ ] test code:서비스 통합 테스트
