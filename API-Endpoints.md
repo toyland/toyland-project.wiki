@@ -57,7 +57,7 @@ API Statistics
 
 ```
 
-## 결제 (Payment API)
+## 💳 결제 (Payment API)
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -67,7 +67,7 @@ API Statistics
 | POST   | /api/v1/payments | 결제 생성 |
 | GET    | /api/v1/payments/search | 결제 검색 |
 
-## 지역 (Region API)
+## 🌍 지역 (Region API)
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -77,7 +77,7 @@ API Statistics
 | POST   | /api/v1/regions | 지역 등록 |
 | GET    | /api/v1/regions/search | 지역 검색 |
 
-## 주문 (Order API)
+## 🛒 주문 (Order API)
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -89,7 +89,7 @@ API Statistics
 | DELETE | /api/v1/orders/{orderId} | 주문 삭제 |
 | GET    | /api/v1/orders/search | 주문 검색 |
 
-## 상품 (Product API)
+## 🛍️ 상품 (Product API)
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -99,7 +99,7 @@ API Statistics
 | POST   | /api/v1/products | 상품 등록 |
 | GET    | /api/v1/products/search | 상품 검색 |
 
-## 리뷰 (Review API)
+## ⭐ 리뷰 (Review API)
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -109,7 +109,7 @@ API Statistics
 | POST   | /api/v1/reviews | review 등록 |
 | GET    | /api/v1/reviews/search | review 검색 |
 
-## 사용자 (User API)
+## 👤 사용자 (User API)
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -119,7 +119,7 @@ API Statistics
 | DELETE | /api/v1/users/{userId} | 회원 삭제 |
 | GET    | /api/v1/users/search | 회원 검색 |
 
-## 카테고리 (Category API)
+## 🏷️ 카테고리 (Category API)
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -129,7 +129,7 @@ API Statistics
 | POST   | /api/v1/categories | 카테고리 등록 |
 | GET    | /api/v1/categories/search | 카테고리 검색 |
 
-## 음식점 (Store API)
+## 🏪 음식점 (Store API)
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -140,7 +140,7 @@ API Statistics
 | POST   | /api/v1/stores/{storeId}/categories | 상점의 카테고리 설정 |
 | GET    | /api/v1/stores/search | 상점 검색 |
 
-## 주소 (Address API)
+## 📬 주소 (Address API)
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -150,7 +150,7 @@ API Statistics
 | POST   | /api/v1/addresses | 주소 등록 |
 | GET    | /api/v1/addresses/search | 주소 검색 |
 
-## QnA (QnA API)
+## ❓ QnA (QnA API)
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
