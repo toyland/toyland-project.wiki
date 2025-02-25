@@ -24,7 +24,7 @@
   - [X] [package structure 고민](https://github.com/toyland/toyland-project/wiki/%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0-%EC%84%A0%ED%83%9D-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
   - [X] [access denied exception 처리](https://github.com/toyland/toyland-project/wiki/access-denied-exception-%EC%B2%98%EB%A6%AC)
   - [X] [no property:Repository 인터페이스와 구현 클래스 패키지 위치 문제](https://github.com/toyland/toyland-project/wiki/no-property:Repository-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4%EC%99%80-%EA%B5%AC%ED%98%84-%ED%81%B4%EB%9E%98%EC%8A%A4-%ED%8C%A8%ED%82%A4%EC%A7%80-%EC%9C%84%EC%B9%98-%EB%AC%B8%EC%A0%9C)
-  - [ ] [github actions에서 CI/CD 실패]()
+  - [X] [github actions에서 CI/CD 실패](https://github.com/toyland/toyland-project/wiki/github-actions%EC%97%90%EC%84%9C-CI-CD-%EC%8B%A4%ED%8C%A8)
   - [ ] [취소된 주문 목록 조회에 대한 로직 오류]()
   - [ ] [lazy loading으로 인한 오류]()
 - [ ] [Retrospective:회고]()
