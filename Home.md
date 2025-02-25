@@ -3,7 +3,7 @@
 
 - [ ] Instroduction:소개
 - [ ] [Skiils:기술](https://github.com/toyland/toyland-project/wiki/Skiils:%EA%B8%B0%EC%88%A0)
-- [ ] How to Execute the Project:실행 방법
+- [ ] [How to Execute the Project:실행 방법]()
 - [ ] Design Artifacts:설계산출물
   - [X] [api](https://github.com/toyland/toyland-project/wiki/API-Endpoints)
   - [ ] [erd](https://github.com/toyland/toyland-project/wiki/erd)
