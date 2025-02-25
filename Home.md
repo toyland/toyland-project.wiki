@@ -5,7 +5,7 @@
 - [ ] [How to Execute the Project:실행 방법](https://github.com/toyland/toyland-project/wiki/How-to-Execute-the-Project:%EC%8B%A4%ED%96%89-%EB%B0%A9%EB%B2%95)
 - [ ] Design Artifacts:설계산출물
   - [X] [api](https://github.com/toyland/toyland-project/wiki/API-Endpoints)
-  - [ ] [erd](https://github.com/toyland/toyland-project/wiki/erd)
+  - [X] [erd](https://github.com/toyland/toyland-project/wiki/erd)
   - [X] [architecture](https://github.com/toyland/toyland-project/wiki/architecture)
   - [X] convention
     - [X] [commit message convent](https://github.com/toyland/toyland-project/wiki/commit-message-convent)
