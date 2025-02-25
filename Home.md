@@ -17,7 +17,7 @@
   - [ ] [erd](https://github.com/toyland/toyland-project/wiki/erd)
   - [X] [architecture](https://github.com/toyland/toyland-project/wiki/architecture)
   - [ ] convention
-    - [ ] commit message convent
+    - [ ] (commit message convent)[https://github.com/toyland/toyland-project/wiki/commit-message-convent]
     - [ ] git flow
     - [ ] package structure
   - [ ] global concerns
