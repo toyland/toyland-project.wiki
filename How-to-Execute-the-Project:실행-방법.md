@@ -1,6 +1,3 @@
-# How to Execute the Project:실행 방법
-
-
 ## 1. git clone https://github.com/toyland/toyland-project.git
 
 ## 2. DB 세팅
