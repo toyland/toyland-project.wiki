@@ -1,11 +1,20 @@
 ## 문제
-GitHub Actions에서 CI/CD 실패
+GitHub Actions에서 CI/CD가 실패하는 상황이 발생했습니다. 
+이 문제로 코드 변경 후 자동으로 배포가 이루어지지 않는 현상이 있었습니다.
 
 ## 해결하려 접근한 방법
-GitHub Actions의 로그를 분석
+DockerHub를 사용하여 레포지토리에 Docker컨테이너를 이미지화 하고,
+ec2에서 DockerHub에 있는 Docker image를 pull하는 방식으로 적용했습니다.
 
 ## 해결에 사용한 기술이 있다면
-GitHub Actions, DockerCompose YAML 설정
+DockerHub: Docker 이미지를 저장하고 배포할 수 있는 클라우드 기반의 레지스트리 서비스
 
 ## 해결 방법
-YAML 파일에서 잘못된 환경 변수&이미지 변수 설정 수정
+빌드가 완료된 Docker 이미지를 DockerHub에 푸시했습니다. 
+이를 통해 EC2 인스턴스에서 해당 이미지를 쉽게 가져올 수 있도록 했습니다.
+
+EC2 인스턴스에서 DockerHub에 푸시한 이미지를 pull하여 실행했습니다. 
+이를 위해 EC2 인스턴스에 Docker를 설치 하고, 적절한 권한 설정을 하였습니다.
+
+CI/CD 파이프라인을 수정하여, 코드 변경 시 자동으로 Docker 이미지를 빌드하고 DockerHub에 푸시한 후,
+EC2에서 해당 이미지를 pull하고 실행하는 단계가 포함되도록 설정했습니다.
