@@ -119,8 +119,7 @@ create table p_order
 
 create table p_store
 (
-    store_id   uuid         not null
-        primary key,
+    store_id   uuid         not null primary key,
     created_at timestamp(6),
     created_by bigint,
     deleted_at timestamp(6),
@@ -141,8 +140,7 @@ create table p_store
 
 create table p_aiqna
 (
-    ai_id      uuid not null
-        primary key,
+    ai_id      uuid not null primary key,
     created_at timestamp(6),
     created_by bigint,
     deleted_at timestamp(6),
@@ -159,8 +157,7 @@ create table p_aiqna
 
 create table p_product
 (
-    product_id    uuid           not null
-        primary key,
+    product_id    uuid           not null primary key,
     created_at    timestamp(6),
     created_by    bigint,
     deleted_at    timestamp(6),
