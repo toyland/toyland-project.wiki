@@ -14,7 +14,7 @@
   - [X] [global concerns](https://github.com/toyland/toyland-project/wiki/%EA%B3%B5%ED%86%B5-%EA%B4%80%EC%8B%AC%EC%82%AC)
     - [X] [consistent common response object:일관된 반환 타입을 위한 객체 정의](https://github.com/toyland/toyland-project/wiki/%EA%B3%B5%ED%86%B5-%EA%B4%80%EC%8B%AC%EC%82%AC#consistent-common-response-object%EC%9D%BC%EA%B4%80%EB%90%9C-%EB%B0%98%ED%99%98-%ED%83%80%EC%9E%85%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B0%9D%EC%B2%B4-%EC%A0%95%EC%9D%98)
     - [X] [test code:서비스 통합 테스트](https://github.com/toyland/toyland-project/wiki/%EA%B3%B5%ED%86%B5-%EA%B4%80%EC%8B%AC%EC%82%AC#test-code%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%86%B5%ED%95%A9-%ED%85%8C%EC%8A%A4%ED%8A%B8)
-    - X] [data 추적/감사를 위한 auditing 정책](https://github.com/toyland/toyland-project/wiki/%EA%B3%B5%ED%86%B5-%EA%B4%80%EC%8B%AC%EC%82%AC#data-%EC%B6%94%EC%A0%81%EA%B0%90%EC%82%AC%EB%A5%BC-%EC%9C%84%ED%95%9C-auditing-%EC%A0%95%EC%B1%85)
+    - [X] [data 추적/감사를 위한 auditing 정책](https://github.com/toyland/toyland-project/wiki/%EA%B3%B5%ED%86%B5-%EA%B4%80%EC%8B%AC%EC%82%AC#data-%EC%B6%94%EC%A0%81%EA%B0%90%EC%82%AC%EB%A5%BC-%EC%9C%84%ED%95%9C-auditing-%EC%A0%95%EC%B1%85)
     - [ ] [soft-delete 정책]()
     - [X] [security: 인증 방식(jwt), filter(인증, 인가)](https://github.com/toyland/toyland-project/wiki/%EA%B3%B5%ED%86%B5-%EA%B4%80%EC%8B%AC%EC%82%AC#security-%EC%9D%B8%EC%A6%9D-%EB%B0%A9%EC%8B%9Djwt-filter%EC%9D%B8%EC%A6%9D-%EC%9D%B8%EA%B0%80)
     - [X] [common exception handling policy](https://github.com/toyland/toyland-project/wiki/%EA%B3%B5%ED%86%B5-%EA%B4%80%EC%8B%AC%EC%82%AC#common-exception-handling-policy)
