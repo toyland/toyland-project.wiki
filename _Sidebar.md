@@ -1,7 +1,7 @@
-- ### [Instroduction:소개](https://github.com/toyland/toyland-project/wiki/Instroduction:%EC%86%8C%EA%B0%9C)
-- ### [Skiils:기술](https://github.com/toyland/toyland-project/wiki/Skiils:%EA%B8%B0%EC%88%A0)
-- ### [How to Execute the Project:실행 방법](https://github.com/toyland/toyland-project/wiki/How-to-Execute-the-Project:%EC%8B%A4%ED%96%89-%EB%B0%A9%EB%B2%95)
-- ### Design Artifacts:설계산출물
+### [Instroduction:소개](https://github.com/toyland/toyland-project/wiki/Instroduction:%EC%86%8C%EA%B0%9C)
+### [Skiils:기술](https://github.com/toyland/toyland-project/wiki/Skiils:%EA%B8%B0%EC%88%A0)
+### [How to Execute the Project:실행 방법](https://github.com/toyland/toyland-project/wiki/How-to-Execute-the-Project:%EC%8B%A4%ED%96%89-%EB%B0%A9%EB%B2%95)
+### Design Artifacts:설계산출물
   - [api](https://github.com/toyland/toyland-project/wiki/API-Endpoints)
   - [erd](https://github.com/toyland/toyland-project/wiki/erd)
   - [architecture](https://github.com/toyland/toyland-project/wiki/architecture)
@@ -17,8 +17,8 @@
     - [security: 인증 방식(jwt), filter(인증, 인가)](https://github.com/toyland/toyland-project/wiki/%EA%B3%B5%ED%86%B5-%EA%B4%80%EC%8B%AC%EC%82%AC#security-%EC%9D%B8%EC%A6%9D-%EB%B0%A9%EC%8B%9Djwt-filter%EC%9D%B8%EC%A6%9D-%EC%9D%B8%EA%B0%80)
     - [common exception handling policy](https://github.com/toyland/toyland-project/wiki/%EA%B3%B5%ED%86%B5-%EA%B4%80%EC%8B%AC%EC%82%AC#common-exception-handling-policy)
     - [swagger api document:API 문서화](https://github.com/toyland/toyland-project/wiki/%EA%B3%B5%ED%86%B5-%EA%B4%80%EC%8B%AC%EC%82%AC#swagger-api-documentapi-%EB%AC%B8%EC%84%9C%ED%99%94)
-- ### [Requirements:요구사항](https://github.com/toyland/toyland-project/wiki/Requirements:%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
-- ### Troubleshooting:트러블슈팅
+### [Requirements:요구사항](https://github.com/toyland/toyland-project/wiki/Requirements:%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
+### Troubleshooting:트러블슈팅
   - [package structure 고민](https://github.com/toyland/toyland-project/wiki/%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0-%EC%84%A0%ED%83%9D-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
   - [access denied exception 처리](https://github.com/toyland/toyland-project/wiki/access-denied-exception-%EC%B2%98%EB%A6%AC)
   - [no property:Repository 인터페이스와 구현 클래스 패키지 위치 문제](https://github.com/toyland/toyland-project/wiki/no-property:Repository-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4%EC%99%80-%EA%B5%AC%ED%98%84-%ED%81%B4%EB%9E%98%EC%8A%A4-%ED%8C%A8%ED%82%A4%EC%A7%80-%EC%9C%84%EC%B9%98-%EB%AC%B8%EC%A0%9C)
